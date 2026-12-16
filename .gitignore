@@ -14,3 +14,4 @@ keystore/
 .idea/
 .vscode/
 __pycache__/
+cineduo/src-tauri/mpv/
