@@ -1,0 +1,11 @@
+{
+  "type": "copieconforme:la_copie",
+  "generator": {
+    "type": "copieconforme:copie",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "preset": "minecraft:overworld"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "boostdrop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Optimise un PC Windows pour jouer, sans rien casser.",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev -- -- --no-elevate",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

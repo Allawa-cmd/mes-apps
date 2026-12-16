@@ -1,0 +1,72 @@
+{
+  "textures": {
+    "gem": "copieconforme:block/altar_gem",
+    "particle": "copieconforme:block/altar_gem"
+  },
+  "elements": [
+    {
+      "from": [
+        10,
+        16,
+        10
+      ],
+      "to": [
+        13,
+        17.5,
+        13
+      ],
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            12,
+            8
+          ],
+          "texture": "#gem"
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            12,
+            8
+          ],
+          "texture": "#gem"
+        },
+        "west": {
+          "uv": [
+            4,
+            4,
+            12,
+            8
+          ],
+          "texture": "#gem"
+        },
+        "east": {
+          "uv": [
+            4,
+            4,
+            12,
+            8
+          ],
+          "texture": "#gem"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#gem"
+        }
+      }
+    }
+  ]
+}

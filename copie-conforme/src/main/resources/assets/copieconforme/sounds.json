@@ -1,0 +1,420 @@
+{
+  "ambient.drone": {
+    "sounds": [
+      {
+        "name": "copieconforme:ambient/drone_1",
+        "stream": true
+      },
+      {
+        "name": "copieconforme:ambient/drone_2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.copieconforme.ambient.drone"
+  },
+  "scare.heartbeat": {
+    "sounds": [
+      "copieconforme:scare/heartbeat_1"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.heartbeat"
+  },
+  "scare.knock": {
+    "sounds": [
+      "copieconforme:scare/knock_1",
+      "copieconforme:scare/knock_2"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.knock"
+  },
+  "scare.sting": {
+    "sounds": [
+      "copieconforme:scare/sting_1",
+      "copieconforme:scare/sting_2",
+      "copieconforme:scare/sting_3"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.sting"
+  },
+  "scare.scream": {
+    "sounds": [
+      "copieconforme:scare/scream_1",
+      "copieconforme:scare/scream_2"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.scream"
+  },
+  "scare.glitch": {
+    "sounds": [
+      "copieconforme:scare/glitch_1",
+      "copieconforme:scare/glitch_2"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.glitch"
+  },
+  "imitator.reveal": {
+    "sounds": [
+      "copieconforme:imitator/reveal_1",
+      "copieconforme:imitator/reveal_2",
+      "copieconforme:imitator/reveal_3"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.reveal"
+  },
+  "imitator.breath": {
+    "sounds": [
+      "copieconforme:imitator/breath_1",
+      "copieconforme:imitator/breath_2"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.breath"
+  },
+  "imitator.chase": {
+    "sounds": [
+      "copieconforme:imitator/chase_1"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.chase"
+  },
+  "imitator.run": {
+    "sounds": [
+      "copieconforme:imitator/run_1",
+      "copieconforme:imitator/run_2"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.run"
+  },
+  "imitator.far_scream": {
+    "sounds": [
+      "copieconforme:imitator/far_scream_1",
+      "copieconforme:imitator/far_scream_2"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.far_scream"
+  },
+  "imitator.flee": {
+    "sounds": [
+      "copieconforme:imitator/flee_1"
+    ],
+    "subtitle": "subtitles.copieconforme.imitator.flee"
+  },
+  "failed_copy.scream": {
+    "sounds": [
+      "copieconforme:scare/failed_scream_1",
+      "copieconforme:scare/failed_scream_2"
+    ],
+    "subtitle": "subtitles.copieconforme.failed_copy.scream"
+  },
+  "lantern.hum": {
+    "sounds": [
+      "copieconforme:lantern/hum"
+    ],
+    "subtitle": "subtitles.copieconforme.lantern.hum"
+  },
+  "lantern.recharge": {
+    "sounds": [
+      "copieconforme:lantern/recharge"
+    ],
+    "subtitle": "subtitles.copieconforme.lantern.recharge"
+  },
+  "whisper.fr": {
+    "sounds": [
+      "copieconforme:voice/whisper_fr_1",
+      "copieconforme:voice/whisper_fr_2",
+      "copieconforme:voice/whisper_fr_3",
+      "copieconforme:voice/whisper_fr_4",
+      "copieconforme:voice/whisper_fr_5",
+      "copieconforme:voice/whisper_fr_6"
+    ],
+    "subtitle": "subtitles.copieconforme.whisper"
+  },
+  "whisper.en": {
+    "sounds": [
+      "copieconforme:voice/whisper_en_1",
+      "copieconforme:voice/whisper_en_2",
+      "copieconforme:voice/whisper_en_3",
+      "copieconforme:voice/whisper_en_4",
+      "copieconforme:voice/whisper_en_5",
+      "copieconforme:voice/whisper_en_6"
+    ],
+    "subtitle": "subtitles.copieconforme.whisper"
+  },
+  "call.fr": {
+    "sounds": [
+      "copieconforme:voice/call_fr_1",
+      "copieconforme:voice/call_fr_2",
+      "copieconforme:voice/call_fr_3",
+      "copieconforme:voice/call_fr_4"
+    ],
+    "subtitle": "subtitles.copieconforme.call"
+  },
+  "call.en": {
+    "sounds": [
+      "copieconforme:voice/call_en_1",
+      "copieconforme:voice/call_en_2",
+      "copieconforme:voice/call_en_3",
+      "copieconforme:voice/call_en_4"
+    ],
+    "subtitle": "subtitles.copieconforme.call"
+  },
+  "voice.altar.fr": {
+    "sounds": [
+      "copieconforme:voice/altar_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.altar"
+  },
+  "voice.altar.en": {
+    "sounds": [
+      "copieconforme:voice/altar_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.altar"
+  },
+  "story.rumble": {
+    "sounds": [
+      "copieconforme:story/rumble_1"
+    ],
+    "subtitle": "subtitles.copieconforme.story.rumble"
+  },
+  "story.bell": {
+    "sounds": [
+      "copieconforme:story/bell_1",
+      "copieconforme:story/bell_2"
+    ],
+    "subtitle": "subtitles.copieconforme.story.bell"
+  },
+  "story.chorus": {
+    "sounds": [
+      "copieconforme:story/chorus_1"
+    ],
+    "subtitle": "subtitles.copieconforme.story.chorus"
+  },
+  "story.imprint": {
+    "sounds": [
+      "copieconforme:story/imprint_1"
+    ],
+    "subtitle": "subtitles.copieconforme.story.imprint"
+  },
+  "portal.open": {
+    "sounds": [
+      "copieconforme:portal/open_1"
+    ],
+    "subtitle": "subtitles.copieconforme.portal.open"
+  },
+  "portal.hum": {
+    "sounds": [
+      "copieconforme:portal/hum_1"
+    ],
+    "subtitle": "subtitles.copieconforme.portal.hum"
+  },
+  "boss.laugh": {
+    "sounds": [
+      "copieconforme:boss/laugh_1",
+      "copieconforme:boss/laugh_2"
+    ],
+    "subtitle": "subtitles.copieconforme.boss.laugh"
+  },
+  "story.collapse": {
+    "sounds": [
+      "copieconforme:story/collapse_1"
+    ],
+    "subtitle": "subtitles.copieconforme.story.collapse"
+  },
+  "music.credits": {
+    "sounds": [
+      {
+        "name": "copieconforme:music/credits_1",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.copieconforme.music.credits"
+  },
+  "voice.boss.fr": {
+    "sounds": [
+      "copieconforme:voice/boss_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.boss"
+  },
+  "voice.boss.en": {
+    "sounds": [
+      "copieconforme:voice/boss_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.boss"
+  },
+  "scare.flesh": {
+    "sounds": [
+      "copieconforme:scare/flesh_1"
+    ],
+    "subtitle": "subtitles.copieconforme.scare.flesh"
+  },
+  "tree.creak": {
+    "sounds": [
+      "copieconforme:tree/creak_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tree.creak"
+  },
+  "tree.roots": {
+    "sounds": [
+      "copieconforme:tree/roots_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tree.roots"
+  },
+  "tree.skitter": {
+    "sounds": [
+      "copieconforme:tree/skitter_1",
+      "copieconforme:tree/skitter_2"
+    ],
+    "subtitle": "subtitles.copieconforme.tree.skitter"
+  },
+  "tree.giggle": {
+    "sounds": [
+      "copieconforme:tree/giggle_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tree.giggle"
+  },
+  "ice.knock": {
+    "sounds": [
+      "copieconforme:ice/knock_1"
+    ],
+    "subtitle": "subtitles.copieconforme.ice.knock"
+  },
+  "ice.crack": {
+    "sounds": [
+      "copieconforme:ice/crack_1"
+    ],
+    "subtitle": "subtitles.copieconforme.ice.crack"
+  },
+  "well.climb": {
+    "sounds": [
+      "copieconforme:well/climb_1"
+    ],
+    "subtitle": "subtitles.copieconforme.well.climb"
+  },
+  "tv.static": {
+    "sounds": [
+      "copieconforme:tv/static_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tv.static"
+  },
+  "tall.drone": {
+    "sounds": [
+      "copieconforme:tall/drone_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tall.drone"
+  },
+  "tree.scream": {
+    "sounds": [
+      "copieconforme:tree/scream_1"
+    ],
+    "subtitle": "subtitles.copieconforme.tree.scream"
+  },
+  "noyee.gurgle": {
+    "sounds": [
+      "copieconforme:noyee/gurgle_1"
+    ],
+    "subtitle": "subtitles.copieconforme.noyee.gurgle"
+  },
+  "noyee.crawl": {
+    "sounds": [
+      "copieconforme:noyee/crawl_1"
+    ],
+    "subtitle": "subtitles.copieconforme.noyee.crawl"
+  },
+  "noyee.scream": {
+    "sounds": [
+      "copieconforme:noyee/scream_1"
+    ],
+    "subtitle": "subtitles.copieconforme.noyee.scream"
+  },
+  "gele.moan": {
+    "sounds": [
+      "copieconforme:gele/moan_1"
+    ],
+    "subtitle": "subtitles.copieconforme.gele.moan"
+  },
+  "gele.scream": {
+    "sounds": [
+      "copieconforme:gele/scream_1"
+    ],
+    "subtitle": "subtitles.copieconforme.gele.scream"
+  },
+  "puppet.creak": {
+    "sounds": [
+      "copieconforme:puppet/creak_1"
+    ],
+    "subtitle": "subtitles.copieconforme.puppet.creak"
+  },
+  "puppet.laugh": {
+    "sounds": [
+      "copieconforme:puppet/laugh_1"
+    ],
+    "subtitle": "subtitles.copieconforme.puppet.laugh"
+  },
+  "disparu.neck": {
+    "sounds": [
+      "copieconforme:disparu/neck_1"
+    ],
+    "subtitle": "subtitles.copieconforme.disparu.neck"
+  },
+  "disparu.scream": {
+    "sounds": [
+      "copieconforme:disparu/scream_1"
+    ],
+    "subtitle": "subtitles.copieconforme.disparu.scream"
+  },
+  "affame.roar": {
+    "sounds": [
+      "copieconforme:affame/roar_1"
+    ],
+    "subtitle": "subtitles.copieconforme.affame.roar"
+  },
+  "affame.jaw": {
+    "sounds": [
+      "copieconforme:affame/jaw_1"
+    ],
+    "subtitle": "subtitles.copieconforme.affame.jaw"
+  },
+  "creux.chatter": {
+    "sounds": [
+      "copieconforme:creux/chatter_1"
+    ],
+    "subtitle": "subtitles.copieconforme.creux.chatter"
+  },
+  "voice.leo.open.fr": {
+    "sounds": [
+      "copieconforme:voice/leo_open_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.open.en": {
+    "sounds": [
+      "copieconforme:voice/leo_open_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.coming.fr": {
+    "sounds": [
+      "copieconforme:voice/leo_coming_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.coming.en": {
+    "sounds": [
+      "copieconforme:voice/leo_coming_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.beg.fr": {
+    "sounds": [
+      "copieconforme:voice/leo_beg_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.beg.en": {
+    "sounds": [
+      "copieconforme:voice/leo_beg_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.thanks.fr": {
+    "sounds": [
+      "copieconforme:voice/leo_thanks_fr"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  },
+  "voice.leo.thanks.en": {
+    "sounds": [
+      "copieconforme:voice/leo_thanks_en"
+    ],
+    "subtitle": "subtitles.copieconforme.voice.leo"
+  }
+}

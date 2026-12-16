@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus</string>
+    <string name="a11y_label">Focus</string>
+    <string name="a11y_description">Focus analyse l\'écran pour masquer automatiquement les contenus inappropriés. Les images sont analysées sur le téléphone et n\'en sortent jamais.</string>
+    <string name="admin_label">Focus</string>
+    <string name="admin_description">Empêche la désinstallation et le contournement de Focus.</string>
+</resources>

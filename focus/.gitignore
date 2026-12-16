@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+local.properties
+keystore/
+Focus.apk
+*.iml
+.idea/
+.kotlin/
+app/src/main/assets/*.onnx
+Focus.apk

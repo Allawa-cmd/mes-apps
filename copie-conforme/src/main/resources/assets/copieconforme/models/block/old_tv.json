@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "copieconforme:block/old_tv_top",
+    "front": "copieconforme:block/old_tv_front",
+    "side": "copieconforme:block/old_tv_side"
+  }
+}

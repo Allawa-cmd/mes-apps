@@ -1,0 +1,7 @@
+models/**/*.onnx
+models/voices/
+tools/rvc/*.pth
+tools/rvc/hubert_base/
+tools/rvcenv/
+shots/
+/target

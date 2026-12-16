@@ -1,0 +1,33 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "copieconforme:block/altar"
+      }
+    },
+    {
+      "when": {
+        "cabin": "true"
+      },
+      "apply": {
+        "model": "copieconforme:block/altar_gem_cabin"
+      }
+    },
+    {
+      "when": {
+        "village": "true"
+      },
+      "apply": {
+        "model": "copieconforme:block/altar_gem_village"
+      }
+    },
+    {
+      "when": {
+        "mine": "true"
+      },
+      "apply": {
+        "model": "copieconforme:block/altar_gem_mine"
+      }
+    }
+  ]
+}

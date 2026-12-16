@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BCB",
+    "CDC",
+    "BCB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bone_block"
+    },
+    "C": {
+      "item": "minecraft:cobweb"
+    },
+    "D": {
+      "item": "minecraft:dark_oak_sapling"
+    }
+  },
+  "result": {
+    "id": "copieconforme:rotten_acorn",
+    "count": 1
+  }
+}

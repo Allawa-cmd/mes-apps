@@ -1,0 +1,16 @@
+node_modules/
+target/
+build/
+dist/
+.gradle/
+.kotlin/
+.env
+*.log
+*.exe
+*.apk
+*.jks
+local.properties
+keystore/
+.idea/
+.vscode/
+__pycache__/

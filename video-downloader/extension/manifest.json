@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Video Downloader",
+  "version": "1.0.0",
+  "description": "Détecte et télécharge les vidéos des pages web (MP4, HLS, DASH) en meilleure qualité, avec téléchargement parallèle.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwdcWcU3HpWNyZGqIYFjcshH0kKVLxcf81Y6YtvHZyJ1e5CI3eUxi4/XO/bNHDUbK15UhSir67Znhg/zMsirJkT9vpnYYeXWtkGlJm/1nDX8xyBU9mWts6kT1WaOmfE+ur4yhLBLKKCL1hVLJX9Icr/5Ojw6A7RJM4N7uTOHWXL9/VWCT3AZBJ2+vH2fkwYEDVX4u0kxuFmKAtiRlmt+/hNSWjK9I6n3Mnn8b/nr7quZmBJtDfD1Q3GnYIWbdifgYnURGpiKZdwJJI3PiYNCSVpkNAQxJ2vrbVwV/WWI08e83HjaiRVf6BmmGre+8F0a6b6cS0QOEv1sZ786t4ov2QwIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "webRequest",
+    "downloads",
+    "storage",
+    "offscreen",
+    "declarativeNetRequestWithHostAccess",
+    "nativeMessaging"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Video Downloader",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

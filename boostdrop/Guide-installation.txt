@@ -1,0 +1,58 @@
+BOOSTDROP - GUIDE RAPIDE
+========================
+
+1. INSTALLER
+------------
+- Double-clique sur BoostDrop_1.0.0_x64-setup.exe.
+- Si un écran bleu « Windows a protégé votre ordinateur » apparaît :
+  clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
+  C'est normal : BoostDrop n'a pas de signature payante, Windows se méfie
+  de tout programme qu'il ne connaît pas encore.
+- Suis l'installation (quelques secondes). Garde Internet branché : sur
+  certains Windows 10, l'installeur télécharge un petit composant de Microsoft.
+
+2. LANCER
+---------
+- Ouvre BoostDrop depuis le menu Démarrer.
+- Windows demande « Voulez-vous autoriser cette application à apporter des
+  modifications à votre appareil ? » : clique sur « Oui ».
+  Sans ça, BoostDrop ne peut presque rien régler.
+
+3. OPTIMISER (une seule fois suffit)
+------------------------------------
+- Clique sur « Analyser » (20 secondes, rien n'est modifié).
+- Regarde la liste. Décoche ce que tu ne veux pas (par exemple Discord au
+  démarrage, si tu veux qu'il se lance tout seul).
+- Clique sur « Optimiser ». BoostDrop crée d'abord un point de restauration
+  Windows, puis applique les changements (1 à 3 minutes).
+- Redémarre quand il le propose. Après le redémarrage, BoostDrop se rouvre
+  tout seul et montre l'avant / après (temps de démarrage, RAM, etc.).
+  Laisse-lui 2 minutes après l'allumage pour mesurer.
+
+4. JOUER
+--------
+- Onglet « Booster de jeu » : clique sur « Jouer boosté » sous ton jeu.
+  BoostDrop ferme les navigateurs, OneDrive, les launchers inutiles, etc.,
+  lance le jeu en priorité haute, et rouvre tout quand tu quittes le jeu.
+  Discord, OBS et Spotify restent ouverts.
+- Tu peux choisir ce qui est fermé en bas de la page (les interrupteurs).
+- Le bouton « Conseils » donne les réglages à mettre dans le jeu pour ta
+  carte graphique.
+
+5. SI UN TRUC NE VA PAS
+-----------------------
+- Onglet « Historique » : bouton « Annuler » sur la ligne en cause,
+  ou « Tout remettre comme avant » en haut. Puis redémarre.
+- Une appli désinstallée te manque (Actualités, Météo…) ? Dans l'Historique,
+  bouton « Réinstaller » : ça ouvre sa page dans le Microsoft Store.
+- En dernier recours : onglet « Outils » > « Restauration du système »,
+  et choisis le point créé par BoostDrop.
+
+6. LE RESTE
+-----------
+- « Santé du PC » : ce qui freine vraiment le PC, et quoi acheter si c'est
+  le matériel (avec un prix indicatif).
+- « Outils » : réparer Windows (10 à 30 min), optimiser le disque, et
+  activer le nettoyage automatique du dimanche.
+- BoostDrop ne touche jamais à l'antivirus (Windows Defender) ni aux mises
+  à jour de sécurité, et rien ne tourne en arrière-plan quand il est fermé.

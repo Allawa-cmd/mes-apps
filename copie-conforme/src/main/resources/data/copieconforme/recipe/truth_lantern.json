@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "ALA",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "L": {
+      "item": "minecraft:lantern"
+    },
+    "C": {
+      "tag": "minecraft:candles"
+    }
+  },
+  "result": {
+    "id": "copieconforme:truth_lantern",
+    "count": 1
+  }
+}

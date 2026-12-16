@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  isAccessibilityTool : sur Android 17, le mode "Protection avancee" coupe les services d'accessibilite qui ne se
+  declarent pas ainsi, et empeche de les reactiver. Focus se declare donc comme outil d'accessibilite pour ne pas
+  etre desactive si ce mode est allume. A revoir avant toute distribution (comme les licences des deux IA) :
+  cette declaration est reservee, sur le Play Store, aux applis d'aide au handicap.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewScrolled|typeViewTextChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:canRetrieveWindowContent="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/a11y_description"
+    android:isAccessibilityTool="true"
+    android:notificationTimeout="0" />

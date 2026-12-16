@@ -1,0 +1,50 @@
+[package]
+name = "voixelle"
+version = "1.0.0"
+edition = "2024"
+description = "VoixElle - modificateur de voix feminine en temps reel"
+
+[[bin]]
+name = "voixelle"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.37"
+egui = "0.37"
+cpal = "0.18"
+hound = "3.5"
+symphonia = { version = "0.5", default-features = false, features = ["wav", "pcm", "adpcm", "mp3", "flac", "ogg", "vorbis", "aac", "isomp4"] }
+rfd = "0.18"
+rtrb = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "7"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rustfft = "6"
+# Neural background-noise removal (RNNoise, Xiph; pure-Rust port, BSD-3-Clause)
+nnnoiseless = { version = "0.5", default-features = false }
+# Neural voice conversion (kNN-VC: WavLM + HiFi-GAN, ONNX models in models/knnvc)
+ort = { version = "=2.0.0-rc.15", features = ["directml"] }
+
+# Audio processing must run fast even in a plain `cargo build`,
+# otherwise the live voice would crackle.
+[profile.dev]
+debug-assertions = false
+overflow-checks = false
+opt-level = 3
+debug = false
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "0.30"
+
+# Which apps use which microphone (to check that Discord listens to the virtual cable).
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = ["Win32_Media_Audio", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_Foundation", "Win32_System_Threading"] }

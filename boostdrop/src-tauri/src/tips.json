@@ -1,0 +1,203 @@
+[
+  {
+    "match": ["fortnite"],
+    "name": "Fortnite",
+    "first": [
+      "Paramètres > Vidéo > Mode de rendu : « Performance - Graphismes allégés ». C'est LE réglage qui change tout sur un petit PC (redémarrage du jeu demandé).",
+      "Distance de vue : Moyenne.",
+      "Ombres, anticrénelage, effets : désactivés ou bas.",
+      "Limite de FPS : la fréquence de ton écran (60, 144…), V-Sync désactivée."
+    ],
+    "integrated": [
+      "Résolution 3D : 70 à 80 %.",
+      "Qualité des maillages (en mode Performance) : Basse.",
+      "Désactive « Afficher l'herbe »."
+    ],
+    "entry": [
+      "Résolution 3D : 90 à 100 %.",
+      "Qualité des maillages : Moyenne."
+    ],
+    "mid": [
+      "Tu peux rester en DirectX 11/12 avec des réglages moyens, mais le mode Performance reste le plus stable en compétitif."
+    ],
+    "extra": [
+      "Dans le launcher Epic : Fortnite > Options > décoche les « Textures haute résolution » pour gagner environ 20 Go et alléger la mémoire."
+    ]
+  },
+  {
+    "match": ["valorant"],
+    "name": "VALORANT",
+    "first": [
+      "Paramètres > Vidéo > Qualité graphique : tout en « Bas ».",
+      "Rendu multithread : Activé (si le processeur a au moins 4 cœurs).",
+      "Anticrénelage : Aucun · Filtrage anisotrope : 1x.",
+      "Améliorer la clarté, Vignette, Distorsion, Projeter les ombres : désactivés.",
+      "Limite de FPS : désactivée ou au double de la fréquence de l'écran."
+    ],
+    "integrated": [
+      "Baisse la résolution à 1600×900 si tu restes sous 60 FPS.",
+      "Ferme absolument le navigateur pendant les parties (le Booster le fait)."
+    ],
+    "entry": ["NVIDIA Reflex : Activé + Boost, si tu as une carte NVIDIA."],
+    "mid": ["NVIDIA Reflex : Activé + Boost, si tu as une carte NVIDIA. Les textures peuvent passer en Moyen sans coût visible."],
+    "extra": []
+  },
+  {
+    "match": ["roblox"],
+    "name": "Roblox",
+    "first": [
+      "En jeu : touche Échap > Paramètres > Mode graphique : « Manuel ».",
+      "Qualité graphique : 1 à 3 barres, puis monte tant que c'est fluide.",
+      "Ferme les onglets du navigateur une fois le jeu lancé (le Booster le fait tout seul)."
+    ],
+    "integrated": ["Reste sur 1 à 2 barres, surtout dans les jeux très chargés (simulateurs, grosses maps)."],
+    "entry": ["3 à 5 barres selon le jeu."],
+    "mid": ["5 barres ou plus ; augmente la limite d'images/seconde dans les paramètres si ton écran va au-delà de 60 Hz."],
+    "extra": ["Chaque jeu Roblox est différent : un simulateur plein d'effets rame plus qu'un obby, même avec les mêmes réglages."]
+  },
+  {
+    "match": ["minecraft"],
+    "name": "Minecraft",
+    "first": [
+      "Options > Paramètres graphiques > Distance de rendu : 8 tronçons (6 sur un petit PC).",
+      "Distance de simulation : 6 à 8 tronçons.",
+      "Graphismes : « Rapides » · Nuages : désactivés · Particules : minimales.",
+      "Lissage de l'éclairage et ombres des entités : désactivés.",
+      "FPS max : la fréquence de ton écran."
+    ],
+    "integrated": ["Installe le mod Sodium (via Fabric, uniquement depuis le site Modrinth) : il double souvent les FPS en Java Edition."],
+    "entry": ["Sodium (via Fabric, depuis Modrinth) reste le meilleur gain, même sur une vraie carte graphique."],
+    "mid": ["Avec Sodium tu peux monter la distance de rendu à 12-16 tronçons."],
+    "extra": [
+      "Mémoire donnée au jeu (launcher > Installations > Plus d'options) : -Xmx3G sur un PC à 8 Go, -Xmx4G à partir de 16 Go. Pas plus, sinon Windows manque de RAM.",
+      "Version Bedrock : désactive « Graphismes sophistiqués », « Ciels magnifiques » et « Éclairage lisse »."
+    ]
+  },
+  {
+    "match": ["counter-strike", "cs2"],
+    "name": "Counter-Strike 2",
+    "first": [
+      "Paramètres > Vidéo > Avancé : qualité globale des ombres, des modèles, des textures et des shaders : Basse.",
+      "Anticrénelage multi-échantillons : aucun ou CMAA2.",
+      "Occlusion ambiante : désactivée · Profondeur de champ HDR : Performance.",
+      "Boost Player Contrast : Activé (on voit mieux les ennemis).",
+      "NVIDIA Reflex : Activé, si carte NVIDIA."
+    ],
+    "integrated": ["FidelityFX Super Resolution : « Performance » pour gagner beaucoup d'images."],
+    "entry": ["FidelityFX Super Resolution : « Qualité » ou « Équilibré »."],
+    "mid": ["Tu peux garder les textures en Moyen ; laisse FSR désactivé si tu dépasses largement 144 FPS."],
+    "extra": []
+  },
+  {
+    "match": ["league of legends"],
+    "name": "League of Legends",
+    "first": [
+      "Options > Vidéo > Graphismes : « Très bas » ou « Bas ».",
+      "Ombres : aucune · Anticrénelage : désactivé · Attendre la synchronisation verticale : non.",
+      "Limite d'images : 60 ou la fréquence de ton écran.",
+      "Masquer les éléments décoratifs : oui."
+    ],
+    "integrated": ["Qualité des personnages et des effets : Très basse."],
+    "entry": ["Qualité des personnages : Moyenne, effets : Basse."],
+    "mid": ["Tout en Moyen ou Élevé sans souci ; garde les ombres basses en partie classée."],
+    "extra": ["Dans le client : Paramètres > Général > coche « Fermer le client pendant la partie ». Ça libère beaucoup de mémoire."]
+  },
+  {
+    "match": ["rocket league"],
+    "name": "Rocket League",
+    "first": [
+      "Qualité de rendu : « Haute performance ».",
+      "Détails de rendu : « Performance » · Textures : basses.",
+      "Désactive : ombres dynamiques, occlusion ambiante, profondeur de champ, flou, bloom, rayons de lumière, effets météo.",
+      "Limite de FPS : fréquence de l'écran, V-Sync désactivée."
+    ],
+    "integrated": ["Résolution 1280×720 si ça reste sous 60 FPS."],
+    "entry": [],
+    "mid": ["Textures en Haute qualité possibles, garde le reste en Performance pour la fluidité."],
+    "extra": []
+  },
+  {
+    "match": ["apex legends"],
+    "name": "Apex Legends",
+    "first": [
+      "Budget de streaming des textures : selon la mémoire de la carte graphique (2 Go → Très bas, 4 Go → Bas/Moyen).",
+      "Détail des modèles et des effets : Bas.",
+      "Occlusion ambiante, éclairage volumétrique, ombres dynamiques ponctuelles : désactivés.",
+      "Couverture des ombres du soleil : Basse · Anticrénelage : aucun ou TSAA."
+    ],
+    "integrated": ["Résolution adaptative : cible 60 FPS."],
+    "entry": ["Résolution adaptative : cible 60 FPS si tu descends en dessous en combat."],
+    "mid": [],
+    "extra": []
+  },
+  {
+    "match": ["grand theft auto v", "gta v", "gtav"],
+    "name": "GTA V",
+    "first": [
+      "Qualité des textures : Normale · MSAA : désactivé · FXAA : activé.",
+      "Qualité des ombres, des reflets et de l'herbe : Normale.",
+      "Densité de population et variété : baissées de moitié.",
+      "Graphismes avancés : tout désactivé."
+    ],
+    "integrated": ["Mise à l'échelle de la distance : au minimum, et résolution 1280×720."],
+    "entry": ["Mise à l'échelle de la distance : la moitié."],
+    "mid": [],
+    "extra": []
+  },
+  {
+    "match": ["overwatch"],
+    "name": "Overwatch 2",
+    "first": [
+      "Préréglage graphique : Bas.",
+      "Échelle de rendu : 75 % sur un petit PC (100 % sinon).",
+      "Reflets dynamiques : désactivés · Détail des ombres : bas · Brouillard local : bas.",
+      "NVIDIA Reflex : Activé + Boost, si carte NVIDIA."
+    ],
+    "integrated": ["Échelle de rendu : 50 à 75 %."],
+    "entry": [],
+    "mid": [],
+    "extra": []
+  },
+  {
+    "match": ["call of duty", "warzone"],
+    "name": "Call of Duty",
+    "first": [
+      "Préréglage : Minimum, puis remonte les textures si la mémoire de la carte graphique le permet.",
+      "Mise à l'échelle : FSR ou DLSS en « Performance » sur un petit PC.",
+      "Streaming de textures à la demande : désactivé (moins de téléchargements en jeu).",
+      "Laisse le jeu « Préparer les shaders » une fois avant de jouer : moins de saccades."
+    ],
+    "integrated": ["Ce jeu est très lourd : en dessous d'une vraie carte graphique, il restera difficile même au minimum."],
+    "entry": [],
+    "mid": [],
+    "extra": []
+  },
+  {
+    "match": ["rainbow six", "siege"],
+    "name": "Rainbow Six Siege",
+    "first": [
+      "Préréglage : Bas.",
+      "Échelle de rendu : 75 à 100 %.",
+      "Lance la version Vulkan si le jeu la propose : souvent plus fluide."
+    ],
+    "integrated": ["Échelle de rendu : 50 à 75 %."],
+    "entry": [],
+    "mid": [],
+    "extra": []
+  },
+  {
+    "match": ["genshin"],
+    "name": "Genshin Impact",
+    "first": [
+      "Paramètres > Graphismes : préréglage Bas, FPS : 60.",
+      "Résolution de rendu : 0,8 à 1,0.",
+      "Ombres, effets visuels, effets sonores (SFX), détails de l'environnement : au plus bas.",
+      "Brouillard volumétrique, reflets, flou de mouvement, bloom : désactivés.",
+      "Effets des coéquipiers en coop : désactivés."
+    ],
+    "integrated": ["Résolution de rendu : 0,8 · Densité de foule : basse."],
+    "entry": [],
+    "mid": [],
+    "extra": []
+  }
+]

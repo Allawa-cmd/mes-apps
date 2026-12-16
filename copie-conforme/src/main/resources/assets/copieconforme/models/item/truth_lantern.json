@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "copieconforme:item/truth_lantern"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "copieconforme:lit": 1
+      },
+      "model": "copieconforme:item/truth_lantern_lit"
+    }
+  ]
+}

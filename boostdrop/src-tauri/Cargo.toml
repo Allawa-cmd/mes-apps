@@ -1,0 +1,51 @@
+[package]
+name = "boostdrop"
+version = "1.0.0"
+description = "BoostDrop - optimiseur de PC pour jouer"
+edition = "2021"
+default-run = "boostdrop"
+
+[lib]
+name = "boostdrop_lib"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "boostdrop"
+path = "src/main.rs"
+
+# Outil de test (pas livré) : cargo build --example bdcli
+[[example]]
+name = "bdcli"
+path = "examples/bdcli.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+winreg = "0.56"
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_Threading",
+  "Win32_System_SystemInformation",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_ProcessStatus",
+  "Win32_System_Performance",
+  "Win32_System_Services",
+  "Win32_System_Power",
+  "Win32_Globalization",
+  "Win32_Storage_FileSystem",
+  "Win32_UI_Shell",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

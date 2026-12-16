@@ -1,0 +1,22 @@
+[package]
+name = "micduo"
+version = "0.1.0"
+edition = "2024"
+description = "Partage ton micro Discord avec ton pote d'une autre appli vocale"
+
+[dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+wasapi = "0.28.0"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Threading",
+] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

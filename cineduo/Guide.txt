@@ -1,0 +1,33 @@
+CinéDuo : regarder les films et séries de ton pote
+==================================================
+
+INSTALLER
+1. Lance CineDuo-Setup.exe (pas besoin d'être administrateur).
+   Si Windows affiche « Windows a protégé votre ordinateur » : clique sur
+   « Informations complémentaires » puis « Exécuter quand même »
+   (l'appli n'est pas signée, c'est normal pour une appli faite maison).
+2. L'appli s'ouvre toute seule à la fin.
+
+SE CONNECTER (une seule fois)
+1. Ton pote va dans « Potes et code », clique « Copier le code » et te l'envoie
+   (Discord, SMS…). Le code commence par CD1-
+2. Toi, va dans « Potes et code », colle le code dans « Ajouter un pote », clique « Ajouter ».
+   Son appli doit être ouverte à ce moment-là.
+3. C'est fait pour toujours : ensuite vos deux applis se retrouvent toutes seules.
+
+TÉLÉCHARGER
+- Dans la colonne de gauche, clique sur son nom (« Chez … »).
+- Clique « Télécharger » sous un film, ou « Tout télécharger » pour une série.
+- Son PC doit être allumé avec CinéDuo ouvert. Si ça coupe, ça reprend tout seul
+  là où ça s'était arrêté.
+- Les vidéos arrivent dans Vidéos\CinéDuo (modifiable dans Réglages).
+
+REGARDER
+- Dans « Ma vidéothèque », clique sur un film ou un épisode.
+- Pendant la lecture : Espace = pause, F = plein écran, flèches = avancer/reculer,
+  # = changer la langue (VF/VO), J = sous-titres, Q = fermer en gardant la position.
+- Pour une série, l'épisode suivant démarre tout seul.
+
+PARTAGER TES VIDÉOS AUSSI
+- « Ajouter des vidéos » ou glisse tes fichiers/dossiers dans la fenêtre :
+  ton pote les voit tout de suite chez lui.
